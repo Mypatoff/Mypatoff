@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-label="Davron: IT enthusiast. I fix computers, live in Linux, and build my own software in Go, C# and Rust.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#040824"/>
+      <stop offset="0.85" stop-color="#1c3bc4"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="800" height="280" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .caret { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .caret { animation: none; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- wallpaper -->
+    <rect width="800" height="280" fill="url(#sky)"/>
+    <g fill="#fff">
+      <circle cx="40" cy="44" r="1" opacity=".8"/><circle cx="120" cy="36" r=".8" opacity=".6"/>
+      <circle cx="210" cy="40" r="1.1" opacity=".9"/><circle cx="300" cy="34" r=".8" opacity=".5"/>
+      <circle cx="390" cy="42" r="1" opacity=".8"/><circle cx="460" cy="58" r=".9" opacity=".7"/>
+      <circle cx="560" cy="40" r="1.1" opacity=".9"/><circle cx="640" cy="54" r=".8" opacity=".6"/>
+      <circle cx="780" cy="120" r=".9" opacity=".6"/><circle cx="12" cy="150" r=".8" opacity=".5"/>
+      <circle cx="462" cy="150" r=".8" opacity=".5"/><circle cx="790" cy="40" r="1" opacity=".7"/>
+    </g>
+    <circle cx="726" cy="62" r="44" fill="#fff" opacity=".05"/>
+    <circle cx="726" cy="62" r="22" fill="#f4f1ea"/>
+    <path d="M726 40 A22 22 0 0 1 726 84 A17 22 0 0 0 726 40 Z" fill="#d9d4c8"/>
+    <circle cx="719" cy="55" r="3.2" fill="#e2ddd1"/>
+
+    <g transform="translate(0 -128) scale(0.5)">
+      <path d="M0 600 L120 560 L230 590 L360 520 L470 575 L600 540 L720 580 L860 500 L980 560 L1100 520 L1230 575 L1360 530 L1480 570 L1600 540 V900 H0 Z" fill="#2a4bdc"/>
+      <path d="M0 690 L150 620 L260 660 L420 580 L560 650 L700 610 L820 670 L980 600 L1120 660 L1260 615 L1400 670 L1600 620 V900 H0 Z" fill="#1834b8"/>
+      <g fill="#122a9a">
+        <polygon points="150,620 0,690 0,730 130,740"/>
+        <polygon points="420,580 260,660 400,770"/>
+        <polygon points="700,610 560,650 680,750"/>
+        <polygon points="980,600 820,670 960,780"/>
+        <polygon points="1260,615 1120,660 1240,770"/>
+        <polygon points="1600,620 1400,670 1600,760"/>
+      </g>
+      <path d="M150 620 L260 660 M420 580 L560 650 M700 610 L820 670 M980 600 L1120 660 M1260 615 L1400 670" stroke="#4a6cf5" stroke-width="3" opacity=".7"/>
+      <path d="M0 790 L180 730 L320 770 L480 705 L640 775 L800 735 L960 795 L1120 745 L1300 805 L1460 755 L1600 785 V900 H0 Z" fill="#0f1f78"/>
+      <polygon points="1408,766 1440,746 1472,766" fill="#0a1658"/>
+      <rect x="1414" y="766" width="52" height="30" fill="#0a1658"/>
+      <rect x="1424" y="774" width="10" height="10" fill="#ff8a4c"/>
+      <rect x="1446" y="774" width="10" height="10" fill="#ffb27a"/>
+    </g>
+
+    <!-- i3bar -->
+    <rect width="800" height="26" fill="#05070f"/>
+    <g class="mono" font-size="12">
+      <rect x="8" y="4" width="62" height="18" rx="2" fill="#3d6bff"/>
+      <text x="16" y="17" fill="#fff"><tspan font-weight="700">1</tspan> about</text>
+      <text x="82" y="17" fill="#9aa1b8"><tspan fill="#eceef5" font-weight="700">2</tspan> projects</text>
+      <text x="168" y="17" fill="#9aa1b8"><tspan fill="#eceef5" font-weight="700">3</tspan> work</text>
+      <text x="230" y="17" fill="#9aa1b8"><tspan fill="#eceef5" font-weight="700">4</tspan> contact</text>
+      <text x="790" y="17" fill="#eceef5" text-anchor="end"><tspan fill="#9aa1b8">i3 </tspan>mypatoff.github.io</text>
+    </g>
+
+    <!-- about.md, the focused window -->
+    <rect x="24" y="48" width="428" height="180" rx="3" fill="#0d101c" fill-opacity=".97" stroke="#3d6bff" stroke-width="2"/>
+    <rect x="25" y="49" width="426" height="21" fill="#3d6bff"/>
+    <text x="35" y="63" class="mono" font-size="11.5" fill="#fff">about.md</text>
+    <text x="46" y="114" class="sans" font-size="34" font-weight="700" fill="#eceef5" letter-spacing="-0.5">Hi, I'm Davron.</text>
+    <text x="46" y="148" class="sans" font-size="16.5" fill="#eceef5">I fix computers, live in Linux, and build</text>
+    <text x="46" y="171" class="sans" font-size="16.5" fill="#eceef5">my own software in Go, C# and Rust.</text>
+    <text x="46" y="206" class="mono" font-size="13" fill="#8aa4ff">&#8594; mypatoff.github.io</text>
+
+    <!-- neofetch -->
+    <rect x="470" y="74" width="306" height="176" rx="3" fill="#0d101c" fill-opacity=".97" stroke="#252a3d" stroke-width="2"/>
+    <rect x="471" y="75" width="304" height="21" fill="#171b2a"/>
+    <text x="481" y="89" class="mono" font-size="11.5" fill="#9aa1b8">davron@portfolio: ~</text>
+    <g class="mono" font-size="12.5">
+      <text x="486" y="120"><tspan fill="#ff7a45" font-weight="700">davron@portfolio</tspan><tspan fill="#9aa1b8"> ~ $ </tspan><tspan fill="#eceef5">neofetch</tspan></text>
+      <g transform="translate(488 132)">
+        <g fill="#1b2a7a" transform="translate(2 2)">
+          <rect x="0" y="0" width="30" height="6"/><rect x="0" y="6" width="12" height="24"/><rect x="24" y="6" width="12" height="24"/><rect x="0" y="30" width="30" height="6"/>
+        </g>
+        <g fill="#3d6bff">
+          <rect x="0" y="0" width="30" height="6"/><rect x="0" y="6" width="12" height="24"/><rect x="24" y="6" width="12" height="24"/><rect x="0" y="30" width="30" height="6"/>
+        </g>
+        <rect x="30" y="0" width="6" height="6" fill="#ff7a45"/>
+      </g>
+      <text x="540" y="143"><tspan fill="#8aa4ff" font-weight="700">Role:</tspan><tspan fill="#eceef5"> IT enthusiast</tspan></text>
+      <text x="540" y="162"><tspan fill="#8aa4ff" font-weight="700">OS:</tspan><tspan fill="#eceef5"> Arch Linux + i3</tspan></text>
+      <text x="540" y="181"><tspan fill="#8aa4ff" font-weight="700">Uptime:</tspan><tspan fill="#eceef5"> ~5 yrs in IT</tspan></text>
+      <text x="540" y="200"><tspan fill="#8aa4ff" font-weight="700">Code:</tspan><tspan fill="#eceef5"> Go, C#, Rust, Python</tspan></text>
+      <text x="486" y="234"><tspan fill="#ff7a45" font-weight="700">davron@portfolio</tspan><tspan fill="#9aa1b8"> ~ $</tspan></text>
+      <rect class="caret" x="636" y="224" width="7" height="13" fill="#eceef5"/>
+    </g>
+  </g>
+</svg>
